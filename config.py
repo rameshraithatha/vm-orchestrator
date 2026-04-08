@@ -1,0 +1,5 @@
+api_version = "/v1"
+vm_base_resource = f"{api_version}/vms"
+vm_resource = f"{vm_base_resource}/<string:vm_id>"
+vm_action_resource = f"{vm_base_resource}/<string:vm_id>/actions"
+healthcheck_resource = f"{api_version}/healthcheck"
